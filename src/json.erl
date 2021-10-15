@@ -540,7 +540,6 @@ escape_char(C, #state{plain_string = Plain}) ->
 
 escape_char($") -> <<$\\, $">>;
 escape_char($\\) -> <<$\\, $\\>>;
-escape_char($/) -> <<$\\, $\/>>;
 escape_char(?BS) -> <<$\\, $b>>;
 escape_char(?FF) -> <<$\\, $f>>;
 escape_char(?LF) -> <<$\\, $n>>;
